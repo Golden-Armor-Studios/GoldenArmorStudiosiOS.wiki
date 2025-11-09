@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Golden Armor Studio Wiki
 
 Welcome to the project wiki. Use the links below to find build guidance and other documentation.
@@ -8,3 +9,6 @@ Welcome to the project wiki. Use the links below to find build guidance and othe
 
 Feel free to extend this page with additional sections as new documentation is added.
 
+=======
+Welcome to the GoldenArmorStudiosiOS wiki!
+>>>>>>> 4cae965 (Initial Home page)
