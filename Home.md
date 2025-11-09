@@ -17,7 +17,7 @@ xcodebuild -scheme "Golden Armor Studio" -configuration Debug -sdk iphonesimulat
 ## Join the Discussion
 - Issues: [github.com/Golden-Armor-Studios/GoldenArmorStudiosiOS/issues](https://github.com/Golden-Armor-Studios/GoldenArmorStudiosiOS/issues)
 - Discussions: [github.com/Golden-Armor-Studios/GoldenArmorStudiosiOS/discussions](https://github.com/Golden-Armor-Studios/GoldenArmorStudiosiOS/discussions)
-- Discord: *(drop your invite link here)*
+- Discord: [[Join our Discord](https://goldenarmorstudio.art/community)](https://goldenarmorstudio.art/community)   
 
 ## Contribute
 Pick a thread, share your prototype, or document a discovery—every update helps the next developer. To publish wiki changes:
